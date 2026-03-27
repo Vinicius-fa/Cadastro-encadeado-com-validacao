@@ -24,7 +24,7 @@ public class PedidoService {
     }
 
     public PedidoResponseDto salvar(PedidoRequestDto request) {
-        Cliente cliente = service.buscarEntidadePorId(request.getClientID());
+        Cliente cliente = service.buscarEntidadePorId(request.getClienteId());
 
         Pedido pedido = new Pedido();
         pedido.setDescricao(request.getDescricao());

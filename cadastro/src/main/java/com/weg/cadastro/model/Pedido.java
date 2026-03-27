@@ -12,10 +12,10 @@ public class Pedido {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(name = "pedido_descricao", nullable = false)
+    @Column(name = "descricao", nullable = false)
     private String descricao;
 
-    @Column(name = "pedido_valor", nullable = false)
+    @Column(name = "valor", nullable = false)
     private double valor;
 
     @ManyToOne

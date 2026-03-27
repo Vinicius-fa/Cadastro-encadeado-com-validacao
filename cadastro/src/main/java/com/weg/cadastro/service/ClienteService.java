@@ -21,7 +21,7 @@ public class ClienteService {
     }
 
     public ClienteResponseDto save(ClienteRequestDto request){
-        Cliente cliente = new Cliente();
+        Cliente cliente = mapper.toEntity(request);
         return mapper.toResponse(repository.save(cliente));
     }
 
@@ -47,6 +47,6 @@ public class ClienteService {
 
     public Cliente buscarEntidadePorId(Long id) {
         return repository.findById(id)
-                .orElseThrow(() -> new RuntimeException("Entidade com o ID" + id + "não encontrada"));
+                .orElseThrow(() -> new RuntimeException("Entidade com o ID" + id + " não encontrada"));
     }
 }

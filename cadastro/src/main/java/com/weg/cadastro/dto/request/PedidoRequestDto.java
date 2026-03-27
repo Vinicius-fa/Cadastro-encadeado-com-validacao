@@ -16,5 +16,5 @@ public class PedidoRequestDto {
     private double valor;
 
     @NotNull(message = "Cliente é obrigatório")
-    private Long clientID;
+    private Long clienteId;
 }

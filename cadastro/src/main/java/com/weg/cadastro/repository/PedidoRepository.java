@@ -9,7 +9,7 @@ import java.util.List;
 @Repository
 public interface PedidoRepository extends JpaRepository<Pedido, Long> {
 
-    List<Pedido> findClienteId(Long clienteId);
+    List<Pedido> findByClienteId(Long clienteId);
 
     List<Pedido> findByClienteNomeContainingIgnoreCase(String nome);
 

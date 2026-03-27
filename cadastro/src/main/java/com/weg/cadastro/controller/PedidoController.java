@@ -21,7 +21,7 @@ public class PedidoController {
 
     @PostMapping
     public ResponseEntity<PedidoResponseDto> cadastrar(@RequestBody @Valid PedidoRequestDto request) {
-        return ResponseEntity.ok(201).body(service.salvar(request));
+        return ResponseEntity.status(201).body(service.salvar(request));
     }
 
     @GetMapping
